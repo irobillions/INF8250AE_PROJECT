@@ -1,0 +1,15 @@
+{
+  "timestamp": "20261209-233922",
+  "git_hash": "ee840f0856f0fb9a0a666e90484ee919e940e2cd",
+  "git_dirty": false,
+  "pytest": "9.2.0",
+  "pytest_exit_code": 0,
+  "python": "3.12.5",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "numba": "0.68.1",
+  "pyyaml": "6.0.4",
+  "seeds": "in the test ids of measurements.csv (T1, T3)",
+  "beta_main_per_min": 0.016666666666666666
+}

@@ -1,0 +1,69 @@
+# Configuration de reference. MODELE FIGE le 2026-12-09 (revision 1) : docs/modelisation-figee.md fait foi.
+# Toute modification exige un test en echec ou une incoherence documentee dans docs/journal.md.
+
+env:
+  grid_size: 3                    # grille 3x3, restaurant au centre
+  distance_classes: [0, 1, 2]     # agregation exacte par distance au restaurant (D15)
+  distance_probs: [0.1111111111111111, 0.4444444444444444, 0.4444444444444444]  # 1/9, 4/9, 4/9
+  n_couriers: 2                   # K
+  queue_capacity: 2               # Q, file non ordonnee
+  tick_minutes: 1                 # D1
+  pickup_minutes: 1               # tau0 = 1 + d_u + d_v
+  trip_max_minutes: 14            # tau <= 14 ; temps restant observe <= 13 (D16)
+  rounding: half_up               # tau = max(1, floor(tau0 * xi + 0.5))
+  xi_n_values: 5                  # calibration logarithmique, CV(xi) = sigma exact (D16)
+  rejection_cost: 30              # c_rej, minutes d'attente equivalentes (D10)
+  initial_state: both_idle_at_center_empty_queue   # x0 (D15)
+  epochs: A                       # A = toutes les epoques ; B = vrais choix seulement (D17)
+  arrivals: bernoulli             # p = lambda = 6 rho / 11 (D12)
+
+scenarios:
+  sigma: [0.0, 0.25, 0.5, 1.0]
+  rho: [0.5, 0.8, 1.0, 1.2]
+
+criteria:
+  horizons_minutes: [30, 60, 240, 1000]   # beta = 1 / H (D19)
+  gamma_calibration: mean_discount_factor # gamma = E_ref[exp(-beta * Delta)] (principale)
+  gamma_sensitivity: discount_of_mean     # gamma = exp(-beta * E_ref[Delta])
+  gamma_oracle_grid: [0.5, 0.7, 0.8, 0.9, 0.95, 0.98, 0.99, 0.995, 0.999]
+  reference_policy: B1                    # affectation immediate maximale, livreur le plus proche / commande la plus proche
+  baselines: [B1, B2, B3]                 # B2 aleatoire uniforme ; B3 equilibre (min max tau0)
+
+exact:
+  tolerance: 1.0e-10
+  max_iterations: 200000
+  certificate_max_rel_gap: 1.0e-6         # T8 : (g(pi) - g_inf) / g(pi)
+  invariance_rel_tol: 1.0e-8              # T9 : 10 x tolerance du solveur
+  tie_rel_eps: 1.0e-8                     # egalites dans le desaccord D
+  tie_sensitivity_multipliers: [0.1, 1, 10, 100]   # D38 : sensibilite de D et des decomptes E3
+
+robustness:
+  rejection_cost_values: [15, 30, 60]     # analyse exacte uniquement
+  rejection_cost_scenarios: {sigma: [0.0, 1.0], rho: [1.0, 1.2], horizon_minutes: 60}
+  epochs_ab_horizon_minutes: 60           # comparaison A/B sur les 16 scenarios
+
+learning:
+  horizon_minutes: 60
+  main_scenarios: {sigma: [0.0, 1.0], rho: [0.5, 1.2]}
+  seeds: [0, 19]                          # 20 graines, flux exogenes communs (D21)
+  n_transitions: 20000000                 # B (D43) ; pilote : pas de plateau a 2e6
+  kappa: 0.6                              # D43 : retenu au pilote pour les trois apprenants
+  eta: 0.1                                # D43 : Differential Q (iii) ; quasi-egalite avec 0.01
+  pilot_budgets: [2000000, 5000000, 10000000, 20000000, 50000000]
+  plateau_tolerance_rel: 0.005            # D43 : fraction de g*, regle bilaterale
+  plateau_first_checkpoint: 15            # D43 : fenetre des points 15 a 20
+  n_checkpoints: 20                       # repli : 10 si l'evaluation exacte est trop lente
+  epsilon: {start: 1.0, end: 0.05, decay_fraction: 0.5}   # commun aux 3 apprenants
+  alpha_exponent_grid: [0.6, 0.8, 1.0]    # alpha = 1 / (1 + n(x,a))**kappa, n compte apres increment
+  eta_grid: [0.001, 0.01, 0.1]            # Differential Q (iii) ; conservation g - eta*sum(Q) => eta bas
+  tuning_configs_per_learner: 3           # (i),(ii): 3 kappa ; (iii): kappa = meilleur de (ii), 3 eta
+  tuning: {sigma: 0.5, rho: 0.8, seeds: [1000, 1002]}
+  coverage_min_visits: 100
+  q_initial: 0.0                          # D40 : Q0 = 0 pour les trois apprenants
+  g_bar_initial: 0.0                      # D40 : g_bar_0 = 0 pour Differential Q (iii)
+
+evaluation:
+  method: exact_renewal                   # evaluation multichaine si necessaire
+  confidence_level: 0.95
+  ci_method: paired_student_t
+  practical_threshold_rel: 0.01           # D13

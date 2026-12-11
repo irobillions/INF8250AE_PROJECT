@@ -1,0 +1,22 @@
+{
+  "timestamp": "20261210-003632",
+  "git_hash": "144f639257d1a82be31375ad0c5f724d29240e3b",
+  "git_dirty": false,
+  "python": "3.12.5",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "numba": "0.68.1",
+  "pyyaml": "6.0.4",
+  "experiment": "E2 stability check (D43)",
+  "seeds": [
+    2000,
+    2001,
+    2002
+  ],
+  "budgets": [
+    20000000,
+    50000000
+  ],
+  "plateau_rule": "D43: within, max_k>=first |g_k - g_last| / g* <= tol; across, |g_B - g_next| / g* <= tol (g_k: mean over the seeds)"
+}

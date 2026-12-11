@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Resultats generes
+courier-smdp/results/*
+!courier-smdp/results/.gitkeep
+
+# Notes de cours : jamais versionnees (droits d'auteur ; traduction FRL autorisee en local seulement)
+data/courses/**
+!data/courses/rl/.gitkeep
+!data/courses/ml/.gitkeep
+
+# LaTeX
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+docs/report/refs.bib
+docs/report/refs_en.bib
+
+# Personnel
+CLAUDE.local.md
+.claude/settings.local.json
+.vscode/
+.idea/
+.DS_Store
+.claude/agents/

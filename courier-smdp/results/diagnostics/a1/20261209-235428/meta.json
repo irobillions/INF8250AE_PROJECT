@@ -1,0 +1,18 @@
+{
+  "timestamp": "20261209-235428",
+  "git_hash": "ee840f0856f0fb9a0a666e90484ee919e940e2cd",
+  "git_dirty": false,
+  "python": "3.12.5",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "numba": "0.68.1",
+  "pyyaml": "6.0.4",
+  "experiment": "A1 diagnostic (D40)",
+  "sigma": 0.0,
+  "rho": 0.5,
+  "seed": 0,
+  "horizon_min": 60,
+  "gamma": 0.9647292782094252,
+  "g_star": 1.1175049478932078
+}

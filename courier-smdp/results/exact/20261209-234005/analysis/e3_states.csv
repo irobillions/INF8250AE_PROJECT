@@ -1,0 +1,16 @@
+sigma,rho,state,mass_mu_star,best_assignment_gap,best_assignment
+0.0,0.8,"courier idle at class 0; courier busy towards class 2, 1 min left; queue: 1 to class 0",0.0006844335356994087,0.011043969962276634,1
+0.0,1.0,"courier idle at class 0; courier busy towards class 1, 1 min left; queue: 1 to class 0",0.0006254897344108348,0.0055956541990145325,1
+0.0,1.0,"courier idle at class 0; courier busy towards class 2, 1 min left; queue: 1 to class 0",0.00042671425911444997,0.6768511624863036,1
+0.0,1.2,"courier idle at class 0; courier busy towards class 1, 1 min left; queue: 1 to class 0",0.000396214780955118,0.2881614021700525,1
+0.0,1.2,"courier idle at class 0; courier busy towards class 2, 1 min left; queue: 1 to class 0",0.000275378094439648,1.18690467763248,1
+0.25,0.8,"courier idle at class 0; courier busy towards class 2, 1 min left; queue: 1 to class 0",0.0007805158962934843,0.3533182753512829,1
+0.25,1.0,"courier idle at class 0; courier busy towards class 1, 1 min left; queue: 1 to class 0",0.000620743419852137,0.2045030925739022,1
+0.25,1.0,"courier idle at class 0; courier busy towards class 2, 1 min left; queue: 1 to class 0",0.0005237597094018372,1.2513081478234112,1
+0.25,1.2,"courier idle at class 0; courier busy towards class 1, 1 min left; queue: 1 to class 0",0.00043345693583634367,0.43991318269949886,1
+0.25,1.2,"courier idle at class 0; courier busy towards class 2, 1 min left; queue: 1 to class 0",0.0003761499104748408,1.8246497014506602,1
+0.5,1.0,"courier idle at class 0; courier busy towards class 1, 1 min left; queue: 1 to class 0",0.0005702847645814907,0.2155416368887293,1
+0.5,1.2,"courier idle at class 0; courier busy towards class 1, 1 min left; queue: 1 to class 0",0.00041797794187103303,0.4379643320116102,1
+1.0,0.8,"courier idle at class 0; courier busy towards class 2, 1 min left; queue: 1 to class 0",0.0005920743530337865,0.20679358937246484,1
+1.0,1.0,"courier idle at class 0; courier busy towards class 2, 1 min left; queue: 1 to class 0",0.0005169930919410805,0.31113251213560744,1
+1.0,1.2,"courier idle at class 0; courier busy towards class 2, 1 min left; queue: 1 to class 0",0.00043792989760857567,0.12344266777418866,1

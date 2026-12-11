@@ -1,0 +1,26 @@
+{
+  "timestamp": "20261209-233002",
+  "git_hash": "5f3f7253029dbae7605ed69a0434de13982d3a5e",
+  "git_dirty": false,
+  "python": "3.12.5",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "numba": "0.68.1",
+  "pyyaml": "6.0.4",
+  "experiment": "E2 pilot",
+  "seeds": [
+    1000,
+    1001,
+    1002
+  ],
+  "n_transitions": 2000000,
+  "g_star": 2.879821926044558,
+  "g_criterion": {
+    "iii": 2.879821926044558,
+    "i": 2.880423813744894,
+    "ii": 2.8800726739748237
+  },
+  "gamma": 0.9743432280780906,
+  "plateau_rule": "(mean g at checkpoint 15 - at 20) / g* <= 0.005 [A CONFIRMER]"
+}

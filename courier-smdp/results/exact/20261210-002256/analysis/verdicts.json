@@ -1,0 +1,109 @@
+{
+  "archive": "20261210-002256",
+  "analysis_git_hash": "144f639257d1a82be31375ad0c5f724d29240e3b",
+  "analysis_git_dirty": false,
+  "H1": {
+    "verdict": "not supported",
+    "rule": "plan P3 at H = 60; grows = non-decreasing with one strict increase (gap steps within 1e-06 flat); 1 % threshold at H = 60",
+    "n_rho_both_grow": 0,
+    "n_rho_D_grows": 0,
+    "max_gap_i_H60": 0.007301960339459719,
+    "max_gap_i_all_H": 0.008772465500703902
+  },
+  "H3": {
+    "verdict": "supported",
+    "n_scenarios_v_diff_positive": 11,
+    "max_v_diff": 0.00012499266759798754,
+    "max_v_diff_lower_bound": 0.00012499261711970572,
+    "max_strictly_optimal_mass": 0.0011445031292539741,
+    "rule": "certified v_diff lower bound > 0 somewhere, variation with rho > 1e-06",
+    "practical_threshold": 0.01
+  },
+  "E4": {
+    "b1_gap_range": [
+      0.002123336768610842,
+      0.02158995500218211
+    ],
+    "b3_beats_b1": [
+      [
+        1.0,
+        0.8
+      ],
+      [
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.2
+      ]
+    ],
+    "b2_beats_b1": [
+      [
+        0.25,
+        0.5
+      ],
+      [
+        0.5,
+        0.5
+      ],
+      [
+        1.0,
+        0.5
+      ]
+    ],
+    "t5_all": true
+  },
+  "E1_policies_worse_than_B1": [
+    [
+      0.0,
+      0.5,
+      30.0,
+      "i",
+      1.0570829868383074
+    ],
+    [
+      0.0,
+      1.2,
+      30.0,
+      "i",
+      1.0141295010975555
+    ],
+    [
+      0.0,
+      1.2,
+      60.0,
+      "i",
+      1.1504387661209754
+    ],
+    [
+      0.0,
+      1.2,
+      240.0,
+      "i",
+      2.208661596018426
+    ],
+    [
+      0.0,
+      1.2,
+      1000.0,
+      "i",
+      2.466923067414944
+    ]
+  ],
+  "D38_tolerance_sensitive": [
+    [
+      1.0,
+      1.2,
+      60.0,
+      "i",
+      "ii"
+    ]
+  ],
+  "E1b_exploratory": {
+    "corr_D_cv_delta_mu_star": 0.16446369249294182,
+    "corr_D_r_inter_mu_star": 0.4218830814231539,
+    "corr_D_cv_tau_mu_star": -0.4350697072181859
+  },
+  "remark1_exploratory_max_abs_diff_i_H1000_vs_per_epoch": 0.00022254823049496983
+}

@@ -1,0 +1,12 @@
+# Execution
+numpy>=1.26
+scipy>=1.11          # noyau creux, linear_sum_assignment (appariement myope)
+numba>=0.59          # boucle chaude du simulateur et des apprenants
+pandas>=2.1          # sorties tabulaires des experiences
+matplotlib>=3.8      # figures du rapport
+pyyaml>=6.0          # configurations d'experiences
+tqdm>=4.66           # barres de progression
+
+# Developpement
+pytest>=8.0
+ruff>=0.5

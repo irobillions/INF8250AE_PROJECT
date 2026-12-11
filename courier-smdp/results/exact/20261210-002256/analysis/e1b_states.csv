@@ -1,0 +1,81 @@
+sigma,rho,state,mass_mu_star,share_of_D,action_i,action_ii,action_pi_star,gap_ii_of_action_i
+0.0,0.5,courier idle at class 0; courier idle at class 1; queue: 1 to class 1,0.01738418264144228,0.31370722928452605,1,2,2,0.04259507810910179
+0.0,0.5,courier idle at class 0; courier idle at class 2; queue: 1 to class 2,0.013288046135131256,0.23979017142396616,1,2,2,0.133123142480585
+0.0,0.5,courier idle at class 0; courier idle at class 2; queue: 1 to class 1,0.013245386219940187,0.23902034956508855,1,2,2,0.10125712939233722
+0.0,0.5,courier idle at class 0; courier idle at class 1; queue: 1 to class 0,0.0043345472379978595,0.07821931190446751,1,2,2,0.05365290270492551
+0.0,0.5,courier idle at class 0; courier idle at class 2; queue: 1 to class 0,0.0032907285066987786,0.05938302326064568,1,2,2,0.10704406725072602
+0.0,0.8,courier idle at class 1; courier idle at class 2; queue: 1 to class 1,0.01845876340030495,0.6806523565237004,1,2,2,0.17038025571088156
+0.0,0.8,"courier idle at class 1; courier busy towards class 2, 3 min left; queue: 1 to class 1, 1 to class 2",0.00219876359338726,0.08107767507615561,2,1,1,1.1315690560957137
+0.0,0.8,"courier idle at class 1; courier busy towards class 2, 2 min left; queue: 1 to class 0, 1 to class 2",0.001040514936562565,0.03836816845259082,2,1,1,1.8263736374221935
+0.0,0.8,"courier idle at class 0; courier busy towards class 1, 1 min left; queue: 1 to class 0",0.0008683105145033132,0.03201826607091258,0,1,1,0.5704265415376426
+0.0,0.8,"courier idle at class 1; courier busy towards class 2, 2 min left; queue: 1 to class 0, 1 to class 1",0.0007414454780561273,0.02734021781027906,2,1,1,0.8619362545339584
+0.0,1.0,courier idle at class 1; courier idle at class 2; queue: 1 to class 1,0.009484455131711889,0.40315491369449963,1,2,2,0.2412931459168135
+0.0,1.0,"courier idle at class 1; courier busy towards class 2, 3 min left; queue: 1 to class 1, 1 to class 2",0.004609822176155134,0.1959493124028697,2,1,1,1.1999434749610032
+0.0,1.0,"courier idle at class 1; courier busy towards class 2, 2 min left; queue: 1 to class 0, 1 to class 2",0.0019446962070481,0.08266303341908346,2,1,1,1.6782869422087572
+0.0,1.0,"courier idle at class 2; courier busy towards class 2, 4 min left; queue: 1 to class 1, 1 to class 2",0.001354835066614096,0.05758985695707541,2,1,1,1.433501781177256
+0.0,1.0,"courier idle at class 0; courier busy towards class 2, 1 min left; queue: 1 to class 1, 1 to class 2",0.0012517951287952047,0.05320994723515934,2,1,2,0.19656493818996523
+0.0,1.2,"courier idle at class 1; courier busy towards class 2, 3 min left; queue: 1 to class 1, 1 to class 2",0.007020807934708742,0.22455914706892868,2,1,1,1.2301805988450951
+0.0,1.2,"courier idle at class 1; courier busy towards class 1, 3 min left; queue: 1 to class 1, 1 to class 2",0.004171961655955762,0.13343936478224802,2,1,1,0.07074670021643215
+0.0,1.2,courier idle at class 1; courier idle at class 2; queue: 1 to class 1,0.0035783394595965638,0.1144524767580657,1,2,2,0.1581640803613027
+0.0,1.2,"courier idle at class 1; courier busy towards class 2, 2 min left; queue: 1 to class 0, 1 to class 2",0.0029163783861821738,0.09327978332717289,2,1,1,1.5369371047873983
+0.0,1.2,"courier idle at class 2; courier busy towards class 2, 4 min left; queue: 1 to class 1, 1 to class 2",0.0022952715327545664,0.07341380400663822,2,1,1,1.3781749065111626
+0.25,0.5,courier idle at class 1; courier idle at class 2; queue: 1 to class 0,0.013713839225792423,0.842578634066094,1,2,2,0.06649778699477338
+0.25,0.5,"courier idle at class 0; courier busy towards class 1, 1 min left; queue: 1 to class 0",0.0008646306244418734,0.05312292776072353,0,1,1,0.8990101791798395
+0.25,0.5,"courier idle at class 0; courier busy towards class 2, 1 min left; queue: 1 to class 0",0.000559728779725734,0.03438975059455237,0,1,1,0.804531071492292
+0.25,0.5,"courier idle at class 2; courier busy towards class 1, 3 min left; queue: 1 to class 1, 1 to class 2",0.0003044514722540526,0.018705506270539518,2,1,2,0.03192691026529815
+0.25,0.5,"courier idle at class 0; courier idle at class 1; queue: 1 to class 1, 1 to class 2",0.00020877773442066233,0.012827309362117066,5,6,6,0.05188673462612314
+0.25,0.8,"courier idle at class 0; courier idle at class 1; queue: 1 to class 1, 1 to class 2",0.0008419107873354498,0.2314506491247949,5,6,6,0.37340984254987575
+0.25,0.8,"courier idle at class 0; courier busy towards class 1, 1 min left; queue: 1 to class 0",0.0008223706196637465,0.2260788394750617,0,1,1,0.43237311330992156
+0.25,0.8,"courier idle at class 0; courier busy towards class 2, 1 min left; queue: 1 to class 0",0.0007805158962934843,0.21457251001746544,0,1,0,0.03239903696135116
+0.25,0.8,"courier idle at class 0; courier busy towards class 1, 2 min left; queue: 1 to class 1, 1 to class 2",0.0003614884905272693,0.09937721079507048,2,1,2,0.24810805432699112
+0.25,0.8,"courier idle at class 0; courier busy towards class 2, 1 min left; queue: 1 to class 0, 1 to class 2",0.00021696269767583243,0.059645461215512355,2,1,2,0.5006821738660392
+0.25,1.0,"courier idle at class 1; courier idle at class 2; queue: 1 to class 0, 1 to class 1",0.0014916787730767148,0.28679305653171894,5,6,6,0.28306875452486224
+0.25,1.0,"courier idle at class 1; courier busy towards class 2, 2 min left; queue: 1 to class 0, 1 to class 1",0.001278071590328892,0.2457245249262035,2,1,1,0.7196228198537824
+0.25,1.0,"courier idle at class 0; courier busy towards class 1, 1 min left; queue: 1 to class 0",0.000620743419852137,0.11934533487672745,0,1,0,0.073639196798581
+0.25,1.0,"courier idle at class 0; courier idle at class 2; queue: 1 to class 0, 1 to class 2",0.0005639940878987193,0.10843459815458145,5,6,6,0.24201951130194743
+0.25,1.0,"courier idle at class 0; courier busy towards class 2, 1 min left; queue: 1 to class 0, 1 to class 2",0.00037732618304072216,0.07254546441020532,2,1,2,0.041773859938416535
+0.25,1.2,"courier idle at class 1; courier busy towards class 2, 1 min left; queue: 1 to class 0, 1 to class 1",0.001948106556247586,0.2661415759155868,2,1,2,0.05423961832951818
+0.25,1.2,"courier idle at class 1; courier busy towards class 2, 2 min left; queue: 1 to class 0, 1 to class 1",0.0019401624004271203,0.26505628099545153,2,1,2,0.42937650963045826
+0.25,1.2,"courier idle at class 1; courier idle at class 2; queue: 1 to class 0, 1 to class 1",0.0019158726462186926,0.2617379237716634,5,6,6,0.6865114640409047
+0.25,1.2,"courier idle at class 0; courier idle at class 2; queue: 1 to class 0, 1 to class 2",0.0007353729825778871,0.10046335701780314,5,6,6,0.513616403267747
+0.25,1.2,"courier idle at class 2; courier busy towards class 0, 1 min left; queue: 1 to class 0, 1 to class 1",0.00024505553812888904,0.033478387973853684,2,1,1,0.40957729044504276
+0.5,0.5,"courier idle at class 0; courier busy towards class 2, 1 min left; queue: 1 to class 0",0.0008780744930131904,0.30689660606217145,0,1,1,1.010581386640098
+0.5,0.5,"courier idle at class 0; courier busy towards class 1, 1 min left; queue: 1 to class 0",0.0008070822657995319,0.28208404885657334,0,1,1,0.6896642723049808
+0.5,0.5,"courier idle at class 2; courier busy towards class 1, 3 min left; queue: 1 to class 1, 1 to class 2",0.0004761902866114897,0.1664336955049707,1,2,2,0.03774655420109241
+0.5,0.5,"courier idle at class 1; courier busy towards class 1, 1 min left; queue: 1 to class 0, 1 to class 2",0.0002007331455182385,0.07015842229095015,2,1,1,0.35243655948896446
+0.5,0.5,"courier idle at class 1; courier busy towards class 1, 1 min left; queue: 1 to class 0, 1 to class 1",0.0001876493968871832,0.06558550953537927,2,1,1,0.24771373673394237
+0.5,0.8,"courier idle at class 0; courier busy towards class 2, 1 min left; queue: 1 to class 0",0.0007883834352735014,0.2144300646412796,0,1,1,0.5450673237859576
+0.5,0.8,"courier idle at class 0; courier busy towards class 1, 1 min left; queue: 1 to class 0",0.0007109717897842901,0.19337510153125323,0,1,1,0.32747639586281707
+0.5,0.8,"courier idle at class 1; courier busy towards class 1, 1 min left; queue: 1 to class 0, 1 to class 2",0.0006238093765798818,0.16966805612481686,2,1,1,0.32824296969144484
+0.5,0.8,"courier idle at class 2; courier busy towards class 1, 5 min left; queue: 1 to class 1, 1 to class 2",0.0005679094739017255,0.1544640079314908,2,1,2,0.11001809699232012
+0.5,0.8,"courier idle at class 2; courier busy towards class 1, 2 min left; queue: 1 to class 0, 1 to class 1",0.0004191288253158759,0.11399760203526897,2,1,2,0.049784835364789615
+0.5,1.0,"courier idle at class 2; courier busy towards class 2, 1 min left; queue: 1 to class 0, 1 to class 2",0.0015019567277742279,0.2881274235016321,2,1,1,0.32515275526014875
+0.5,1.0,"courier idle at class 1; courier busy towards class 1, 1 min left; queue: 1 to class 0, 1 to class 2",0.000931420438418946,0.17867876361265728,2,1,2,0.21429130472785118
+0.5,1.0,"courier idle at class 1; courier busy towards class 1, 1 min left; queue: 1 to class 0, 1 to class 1",0.0009154904918378477,0.17562284703393383,2,1,1,0.36956639799421964
+0.5,1.0,"courier idle at class 0; courier busy towards class 2, 1 min left; queue: 1 to class 0",0.0006483903052555946,0.12438376194338244,0,1,1,0.3725628368945877
+0.5,1.0,"courier idle at class 0; courier busy towards class 1, 1 min left; queue: 1 to class 0",0.0005702847645814907,0.10940040870857852,0,1,0,0.03630647683854704
+0.5,1.2,"courier idle at class 2; courier busy towards class 2, 1 min left; queue: 1 to class 0, 1 to class 2",0.002019188141687583,0.4359126286346917,2,1,2,0.23874864035053633
+0.5,1.2,"courier idle at class 1; courier busy towards class 1, 1 min left; queue: 1 to class 0, 1 to class 2",0.0012030255990814586,0.2597152986309301,2,1,2,0.12142033791133144
+0.5,1.2,"courier idle at class 0; courier busy towards class 2, 1 min left; queue: 1 to class 0",0.000488433476165597,0.10544550857483612,0,1,1,0.45295076640326215
+0.5,1.2,"courier idle at class 0; courier idle at class 2; queue: 1 to class 0, 1 to class 1",0.0004729562642556617,0.10210420917419813,5,6,6,0.3906353857413478
+0.5,1.2,"courier idle at class 0; courier busy towards class 1, 2 min left; queue: 1 to class 0, 1 to class 1",0.0001842068085514455,0.0397675048056478,1,2,2,0.05659347935892356
+1.0,0.5,"courier idle at class 0; courier busy towards class 2, 1 min left; queue: 1 to class 1",0.002562021705911301,0.26504883690001435,0,1,1,0.8242210200023692
+1.0,0.5,"courier idle at class 0; courier busy towards class 1, 1 min left; queue: 1 to class 1",0.0022657970927935983,0.23440351137960597,0,1,1,0.9735577559348201
+1.0,0.5,"courier idle at class 1; courier idle at class 2; queue: 1 to class 1, 1 to class 2",0.0009078708030025653,0.09392196008180222,5,6,6,0.051713433294779065
+1.0,0.5,"courier idle at class 1; courier busy towards class 2, 1 min left; queue: 1 to class 1, 1 to class 2",0.0008075035027418079,0.08353866155801162,1,2,2,0.010981611519540024
+1.0,0.5,"courier idle at class 2; courier busy towards class 1, 1 min left; queue: 1 to class 1, 1 to class 2",0.0006419276042237663,0.06640933778232887,2,1,1,0.3209604132930224
+1.0,0.8,"courier idle at class 1; courier idle at class 2; queue: 1 to class 1, 1 to class 2",0.002478226134262348,0.16318922129602337,5,6,6,0.16161648980769883
+1.0,0.8,"courier idle at class 0; courier busy towards class 2, 1 min left; queue: 1 to class 1",0.002362857792218371,0.15559230766490564,0,1,1,0.9618174434733078
+1.0,0.8,"courier idle at class 0; courier busy towards class 1, 1 min left; queue: 1 to class 1",0.0021181152864358254,0.13947620817563156,0,1,1,1.1214796020617825
+1.0,0.8,"courier idle at class 1; courier busy towards class 2, 1 min left; queue: 1 to class 0",0.001678138837770287,0.11050410871559162,0,1,1,1.2542990182864742
+1.0,0.8,"courier idle at class 1; courier busy towards class 1, 3 min left; queue: 1 to class 1, 1 to class 2",0.0011738427880564662,0.07729661464647,2,1,2,0.1878522473686246
+1.0,1.0,"courier idle at class 0; courier busy towards class 2, 1 min left; queue: 1 to class 1",0.002106245405813052,0.20987672292586224,0,1,1,1.2655871634015625
+1.0,1.0,"courier idle at class 1; courier busy towards class 1, 3 min left; queue: 1 to class 1, 1 to class 2",0.0018118848985889955,0.1805451842340869,2,1,2,0.00028234715693997714
+1.0,1.0,"courier idle at class 2; courier busy towards class 2, 1 min left; queue: 1 to class 0, 1 to class 2",0.0007752720977289245,0.07725195117251572,2,1,1,0.3137384697727157
+1.0,1.0,"courier idle at class 1; courier busy towards class 2, 1 min left; queue: 1 to class 0, 1 to class 2",0.0007098124887578714,0.07072923156114656,2,1,2,0.061778579310555415
+1.0,1.0,"courier idle at class 2; courier busy towards class 2, 1 min left; queue: 1 to class 0, 1 to class 1",0.0006817766801210141,0.06793560474774643,2,1,2,0.0249088985066237
+1.0,1.2,"courier idle at class 2; courier busy towards class 2, 1 min left; queue: 1 to class 0, 1 to class 2",0.0009356061447782843,0.1553224206471888,2,1,1,0.4575736923041518
+1.0,1.2,"courier idle at class 1; courier busy towards class 2, 1 min left; queue: 1 to class 0, 1 to class 2",0.00086753646329388,0.14402199497144008,2,1,2,0.00514074308000545
+1.0,1.2,"courier idle at class 0; courier busy towards class 2, 1 min left; queue: 1 to class 1, 1 to class 2",0.0007872261507346095,0.13068947014862134,2,1,2,0.14610908277057888
+1.0,1.2,"courier idle at class 2; courier busy towards class 1, 1 min left; queue: 1 to class 0, 1 to class 2",0.0007562186702817982,0.12554183730227833,2,1,1,0.2907659245439618
+1.0,1.2,"courier idle at class 1; courier busy towards class 1, 1 min left; queue: 1 to class 0, 1 to class 1",0.0006978330864005732,0.11584909397225202,2,1,2,0.1225960314590111

@@ -1,0 +1,13 @@
+{
+  "timestamp": "20261210-021729",
+  "git_hash": "f3f46dfe9d0545f568e6524d0c11b936ee5f160f",
+  "git_dirty": false,
+  "python": "3.12.5",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "numba": "0.68.1",
+  "pyyaml": "6.0.4",
+  "experiment": "R3 mechanism diagnostic (exploratory)",
+  "horizon_min": 60
+}
