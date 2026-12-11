@@ -25,10 +25,8 @@ produces every figure and table of the report from archived results.
 .
 ├── README.md                     this file
 ├── docs/
-│   ├── report.pdf                final report
 │   ├── supplementary.pdf         supplementary material (S1 to S8)
 │   ├── frozen-model_en.md        design document (English translation, see below)
-│   ├── modelisation-figee.md     design document (French original, authoritative)
 │   └── INF8250AE_Proposal_report_en.pdf   project proposal
 └── courier-smdp/
     ├── requirements.txt          dependencies (execution and development)
