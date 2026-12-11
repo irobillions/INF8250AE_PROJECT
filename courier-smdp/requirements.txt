@@ -1,12 +1,12 @@
 # Execution
 numpy>=1.26
-scipy>=1.11          # noyau creux, linear_sum_assignment (appariement myope)
-numba>=0.59          # boucle chaude du simulateur et des apprenants
-pandas>=2.1          # sorties tabulaires des experiences
-matplotlib>=3.8      # figures du rapport
-pyyaml>=6.0          # configurations d'experiences
-tqdm>=4.66           # barres de progression
+scipy>=1.11          # sparse kernel, linear_sum_assignment (myopic matching)
+numba>=0.59          # hot loop of the simulator and of the learners
+pandas>=2.1          # tabular outputs of the experiments
+matplotlib>=3.8      # figures of the report
+pyyaml>=6.0          # experiment configurations
+tqdm>=4.66           # progress bars
 
-# Developpement
+# Development
 pytest>=8.0
 ruff>=0.5
