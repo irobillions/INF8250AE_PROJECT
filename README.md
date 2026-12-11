@@ -5,7 +5,7 @@
 INF8250AE Reinforcement Learning, Polytechnique Montréal, Fall 2026.
 Christ Bouka and Beaurel Fohom.
 
-Report: [`docs/report.pdf`](docs/report.pdf). Supplementary material (proofs, model and protocol
+Supplementary material (proofs, model and protocol
 details, validation, additional results, full limitations): [`docs/supplementary.pdf`](docs/supplementary.pdf).
 
 A meal-delivery platform assigns orders to motorcycle couriers, or defers its decision. Decisions
