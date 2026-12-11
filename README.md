@@ -206,10 +206,7 @@ the loading fail.
 
 ## Design document
 
-[`docs/frozen-model_en.md`](docs/frozen-model_en.md) translates the design document
-[`docs/modelisation-figee.md`](docs/modelisation-figee.md), frozen before the experiments; the French
-original is authoritative. The docstrings cite its sections ("section 2.4"), whose numbers are the
-same in both files. The decisions that evolved after it was frozen are listed in its preface and
+[`docs/frozen-model_en.md`](docs/frozen-model_en.md) frozen before the experiments. The decisions that evolved after it was frozen are listed in its preface and
 described in the report.
 
 ## Use of generative AI
