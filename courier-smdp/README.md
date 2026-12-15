@@ -1,8 +1,5 @@
 # courier-smdp
 
-Code de recherche du projet. **Le modèle est figé dans `../docs/modelisation-figee.md`, qui fait foi.**
-Règles : `../rules/code-rule.md` et `../rules/RL-rule.md`.
-
 > **État actuel : squelette.** Les fichiers de `src/` contiennent seulement la description de leur
 > rôle (docstring). Rien n'est encore implémenté.
 
